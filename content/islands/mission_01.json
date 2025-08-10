@@ -1,0 +1,12 @@
+{
+  "id": "island_01",
+  "name": "Broken Reef",
+  "summary": "Secure the relay and extract before the weather front moves in.",
+  "grid": { "w": 10, "h": 10 },
+  "lz": [{"x":1,"y":8}, {"x":2,"y":8}],
+  "pois": [
+    {"id":"relay","x":5,"y":3,"difficulty":3,"type":"objective"},
+    {"id":"nest","x":3,"y":4,"difficulty":2,"type":"threat"}
+  ],
+  "win": {"type":"secure_all_objectives"}
+}

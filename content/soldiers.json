@@ -1,0 +1,12 @@
+{
+  "soldiers": [
+    {"id": "ldr", "name": "A. Mercer", "callsign": "Actual", "role": "Leader", "level": 1, "stats": {"Aim": 3, "Toughness": 3, "Awareness": 2, "Morale": 3}},
+    {"id": "med", "name": "K. Lowe",   "callsign": "Doc",    "role": "Medic",  "level": 1, "stats": {"Aim": 2, "Toughness": 2, "Awareness": 3, "Morale": 3}},
+    {"id": "sct", "name": "R. Webb",   "callsign": "Gnat",   "role": "Scout",  "level": 1, "stats": {"Aim": 3, "Toughness": 2, "Awareness": 4, "Morale": 2}},
+    {"id": "snr", "name": "P. Singh",  "callsign": "Longbow","role": "Marksman","level": 1, "stats": {"Aim": 4, "Toughness": 2, "Awareness": 3, "Morale": 2}},
+    {"id": "eng", "name": "M. Holt",   "callsign": "Spanner","role": "Engineer","level": 1, "stats": {"Aim": 2, "Toughness": 3, "Awareness": 2, "Morale": 3}},
+    {"id": "aut", "name": "S. Khan",   "callsign": "Dingo",  "role": "Autorifle","level": 1, "stats": {"Aim": 3, "Toughness": 3, "Awareness": 2, "Morale": 2}},
+    {"id": "brc", "name": "I. Okoro",  "callsign": "Torch",  "role": "Breacher","level": 1, "stats": {"Aim": 3, "Toughness": 3, "Awareness": 2, "Morale": 2}},
+    {"id": "cmp", "name": "J. Ward",   "callsign": "Comet",  "role": "Comms",  "level": 1, "stats": {"Aim": 2, "Toughness": 2, "Awareness": 3, "Morale": 3}}
+  ]
+}
